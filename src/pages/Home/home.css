@@ -1,0 +1,100 @@
+.home-container {
+  background: black;
+  color: aqua;
+  min-height: 100vh;
+  padding: 40px 20px;
+  padding-top: 150px;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-content {
+  display: flex;
+  align-items: flex-start;      /* changed from center to flex-start to align top */
+  justify-content: space-between;
+  max-width: 1100px;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 40px;                    /* add gap between children */
+}
+
+.text-section {
+  max-width: 400px;             /* reduced width to fit skills */
+  flex: 1 1 400px;              /* flexible width */
+}
+
+.image-section {
+  flex: 1 1 280px;
+  max-width: 280px;
+}
+
+.image-section img {
+  width: 100%;                 /* make image responsive to container */
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid aqua;
+}
+
+/* New skills container style */
+.skills-section {
+  flex: 1 1 300px;             /* flexible width */
+  max-width: 300px;
+  color: aqua;
+}
+
+/* Keep your existing styles below */
+.text-section h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.text-section h1 span {
+  color: aqua;
+}
+
+.text-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: aqua;
+}
+
+.text-section p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  background: aqua;
+  color: black;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid aqua;
+  color: aqua;
+}
+
+.btn-outline:hover {
+  background: aqua;
+  color: black;
+}

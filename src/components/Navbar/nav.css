@@ -1,0 +1,50 @@
+.navbar {
+  background: black;
+  color: aqua;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  position: fixed;  /* sticky navbar */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 255, 255, 0.2);
+  box-sizing: border-box;
+}
+
+/* Logo on left */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  user-select: none;
+  /* no margin needed, stays left */
+}
+
+/* Nav links aligned right */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin-left: auto;    /* pushes nav links to the right */
+  padding: 0;
+  justify-content: flex-end; /* align items to the right inside ul */
+}
+
+/* Links style */
+.nav-links li a {
+  color: aqua;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border: 2px solid aqua;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: black;
+  background: aqua;
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.6);
+  border-color: aqua;
+}
